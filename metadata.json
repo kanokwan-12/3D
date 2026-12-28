@@ -1,0 +1,6 @@
+{
+  "name": "HydroRoad 3D: วิศวกรป้องกันน้ำท่วมถนน",
+  "description": "เกมจำลอง 3 มิติเชิงวิศวกรรมสำหรับวางระบบระบายน้ำ แก้ไขปัญหาน้ำท่วมขังถนนเมื่อฝนตกหนัก พร้อมระบบคะแนน คำชี้แจงการเล่น และข้อมูลผู้จัดทำ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
